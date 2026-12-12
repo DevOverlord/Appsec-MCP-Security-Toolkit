@@ -1,5 +1,6 @@
 # AppSec MCP Security Toolkit
 
+> **Author:** Devjyoti Raha
 Controlled Model Context Protocol (MCP) tools for AppSec workflows.
 
 ## Purpose
